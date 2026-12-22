@@ -1,0 +1,80 @@
+{
+  "username": "JuliaLavagnini",
+  "headerName": "JULIA",
+  "role": "Software engineer working on data and DevOps",
+  "location": "London, UK",
+  "photo": {
+    "file": "photo.jpg",
+    "crop": { "left": 92, "top": 48, "size": 280 },
+    "backgroundBrightness": 135
+  },
+  "about": [
+    { "message": "Build an order monitoring pipeline on Azure", "date": "today" },
+    { "message": "Learn Delta Lake and Power BI on real order data", "date": "this week" },
+    { "message": "Ship a FastAPI series catalogue with a web page", "date": "last month" },
+    { "message": "Publish my first repo, a weather app", "date": "2023" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Django", "icon": "django" },
+    { "name": "Spring Boot", "icon": "springboot" },
+    { "name": "Azure", "icon": "azure" },
+    { "name": "Databricks", "icon": "databricks" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Kubernetes", "icon": "kubernetes" },
+    { "name": "pandas", "icon": "pandas" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "order_monitoring",
+      "url": "https://github.com/JuliaLavagnini/order_monitoring",
+      "description": "Azure pipeline that lists paid orders the seller hasn't shipped on time. It found 1,635 in two years of real data.",
+      "language": "Python",
+      "tags": ["Data Factory", "Databricks", "Delta Lake"]
+    },
+    {
+      "name": "library-platform",
+      "url": "https://github.com/JuliaLavagnini/library-platform",
+      "description": "Library microservices I rebuilt from my university coursework, with about 240 tests and Argo CD deploys.",
+      "language": "TypeScript",
+      "tags": ["React", "Kubernetes", "MongoDB"]
+    },
+    {
+      "name": "InsightForge",
+      "url": "https://github.com/JuliaLavagnini/Web_inno_coursework",
+      "description": "Upload a CSV, plot any two columns and group the rows with K-means. Everything runs in the browser.",
+      "language": "JavaScript",
+      "tags": ["D3.js", "Web Workers"]
+    },
+    {
+      "name": "series-catalogue",
+      "url": "https://github.com/JuliaLavagnini/catagolo_series",
+      "description": "REST API and web page to add, search and delete TV series, with every entry validated before it is saved.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLite", "Pydantic"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/JuliaLavagnini" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/julialavagnini" },
+    { "name": "Email", "icon": "gmail", "url": "" }
+  ],
+  "colours": {
+    "light": {
+      "card": "#FCF6EA", "border": "#E9DBBD", "text": "#211605", "secondary": "#75654A",
+      "squares": ["#F2E8D3", "#F5D28F", "#E5A53A", "#B86A04", "#743C02"]
+    },
+    "dark": {
+      "card": "#130E06", "border": "#2E2413", "text": "#FCF5E8", "secondary": "#A8987C",
+      "squares": ["#231A0C", "#55340A", "#8C560B", "#E0900F", "#FFC45C"]
+    }
+  }
+}

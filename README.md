@@ -1,29 +1,45 @@
-# Hey, I'm Julia 👋
+<!-- Written by profile/render.mjs. Edit profile/config.json instead. -->
 
-### 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/inkedin.com/in/julialavagnini) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:julia.lavagninimaia@gmail.com) 
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img src="profile/cards/header-light.svg" width="100%" alt="JULIA. Software engineer working on data and DevOps. London, UK."></picture>
+</p>
 
-## 💫 About Me:
-🔭 I’m currently working on software engineering, DevOps and data engineering projects to explore ideas and solve problems.<br>
-⚡ Fun fact: I love building LEGO sets <br>
-🧠 Software Engineering Graduated | AI & Data Enthusiast | Problem Solver <br>
-🚀 Building projects in AI, automation, web development, and computer networks. <br>
-❤ Passionate about technology, AI, and innovation in software development. <br>
-✨ Interest in automotive AI, data analytics, and scalable systems. <br>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me, as a git log. Build an order monitoring pipeline on Azure (today). Learn Delta Lake and Power BI on real order data (this week). Ship a FastAPI series catalogue with a web page (last month). Publish my first repo, a weather app (2023)."></picture>
+</p>
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=JuliaLavagnini&theme=default&hide_border=false)<br/>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, TypeScript, JavaScript, React, Node.js, FastAPI, Django, Spring Boot, Azure, Databricks, PostgreSQL, MongoDB, Docker, Kubernetes, pandas, Git."></picture>
+</p>
 
-![](https://github-readme-stats.shion.dev/api?username=JuliaLavagnini&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats (sample data): Commits 480, PRs 24, Issues 9, Stars 3, Repos 12."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages (sample data): Python 42.0%, TypeScript 27.0%, JavaScript 14.0%, HTML 9.0%, CSS 5.0%, Other 3.0%."></picture>
+</p>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=JuliaLavagnini&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions in the last year (sample data): 694. Current streak: 7 days. Longest streak: 19 days."></picture>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=JuliaLavagnini&limit=5&theme=radical&combine_all_yearly_contributions=true)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-light.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
 
----
-[![](https://komarev.com/ghpvc/?username=JuliaLavagnini&icon=7&color=5)](https://visitcount.itsvg.in)
+<p align="center">
+<a href="https://github.com/JuliaLavagnini/order_monitoring"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-order-monitoring-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-order-monitoring-light.svg"><img src="profile/cards/project-order-monitoring-light.svg" width="49%" alt="order_monitoring: Azure pipeline that lists paid orders the seller hasn't shipped on time. It found 1,635 in two years of real data. Python, Data Factory, Databricks, Delta Lake."></picture></a>
+<a href="https://github.com/JuliaLavagnini/library-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-library-platform-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-library-platform-light.svg"><img src="profile/cards/project-library-platform-light.svg" width="49%" alt="library-platform: Library microservices I rebuilt from my university coursework, with about 240 tests and Argo CD deploys. TypeScript, React, Kubernetes, MongoDB."></picture></a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+<a href="https://github.com/JuliaLavagnini/Web_inno_coursework"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-insightforge-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-insightforge-light.svg"><img src="profile/cards/project-insightforge-light.svg" width="49%" alt="InsightForge: Upload a CSV, plot any two columns and group the rows with K-means. Everything runs in the browser. JavaScript, D3.js, Web Workers."></picture></a>
+<a href="https://github.com/JuliaLavagnini/catagolo_series"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-series-catalogue-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-series-catalogue-light.svg"><img src="profile/cards/project-series-catalogue-light.svg" width="49%" alt="series-catalogue: REST API and web page to add, search and delete TV series, with every entry validated before it is saved. Python, FastAPI, SQLite, Pydantic."></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/JuliaLavagnini"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
+<a href="https://www.linkedin.com/in/julialavagnini"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main. Everything up-to-date."></picture>
+</p>
